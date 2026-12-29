@@ -22,7 +22,7 @@ const Navbar = () => {
         </ul>
 
         <span>
-            <button className="bg-[#FB9D8D] border border-black hover:bg-blue-700 text-black font-bold py-2 px-4 rounded-md mr-3">
+            <button className="bg-[#FB9D8D] border border-black hover:bg-[#ffd8d1] text-black font-bold py-2 px-4 rounded-md mr-3">
                 Start a Trip
             </button>
         </span>
