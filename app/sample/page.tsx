@@ -1,5 +1,6 @@
 import Image from "next/image";
 import OptionsGroup from "@/components/OptionsGroup";
+import BudgetSplit from "@/components/BudgetSplit"
 
 const OPTIONS = ["You","Melanie","Shaheed","Karen","Everyone"];
 
@@ -54,8 +55,11 @@ export default function home() {
           </div>
           <div>
             <OptionsGroup/>
+            <BudgetSplit/>
           </div>
         </div>
+
+        
       </section>
     </div>
   );
