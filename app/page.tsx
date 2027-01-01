@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link"
 
 export default function Home() {
   return (
@@ -16,12 +17,12 @@ export default function Home() {
             </span>
 
             <div>
-              <button className="bg-[#FB9D8D] border border-black hover:bg-[#ffd8d1] text-black font-bold py-2 px-4 rounded-4xl mr-5">
+              <Link href="/trips" className="bg-[#FB9D8D] border border-black hover:bg-[#ffd8d1] text-black font-bold py-2 px-4 rounded-4xl mr-5">
                 Start a trip
-              </button>
-              <button className="bg-[#f9eee3] border border-black hover:bg-[#ffffff] text-black font-bold py-2 px-4 rounded-4xl mr-3">
+              </Link>
+              <Link href="/sample" className="bg-[#f9eee3] border border-black hover:bg-[#ffffff] text-black font-bold py-2 px-4 rounded-4xl mr-3 ">
                 See a sample trip
-              </button>
+              </Link>
             </div>
           </div>
           <div>
