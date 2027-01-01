@@ -15,10 +15,10 @@ const Navbar = () => {
 
 
         </span>
-        <ul className="flex space-x-4">
-            <li><Link href="/">How it works</Link></li>
-            <li><Link href="/about">Sample trip</Link></li>
-            <li><Link href="/contact">FAQ</Link></li>
+        <ul className="flex space-x-4 text-xl">
+            <li><Link className='no-underline hover:underline' href="/">How it works</Link></li>
+            <li><Link className='no-underline hover:underline' href="/about">Sample trip</Link></li>
+            <li><Link className='no-underline hover:underline' href="/contact">FAQ</Link></li>
         </ul>
 
         <span>
