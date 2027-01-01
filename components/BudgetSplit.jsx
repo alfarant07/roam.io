@@ -1,4 +1,7 @@
+"use client"
+
 import React from "react";
+import {useState} from "react"
 const friends = ["You", "Melanie", "Shaheed", "Karen"];
 const categories = [
   {
@@ -37,29 +40,30 @@ function getTotal(person) {
 }
 
 const BudgetSplit = () => {
+  const [selected,setSelected] = useState("You");
   return (
     <div>
-      <table>
+      <table className="w-full border-separate border-spacing-0 overflow-hidden rounded-[14px] border-[1.5px] border-[#1d222d] bg-white tabular-nums">
         <thead>
-          <tr>
-            <th>Person</th>
-            <th>Stay</th>
-            <th>Food</th>
-            <th>Travel</th>
-            <th>Entertainment</th>
-            <th>Total</th>
+          <tr className=" bg-blue-100">
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left font-bold">Person</th>
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left  font-bold">Stay</th>
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left  font-bold">Food</th>
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left  font-bold">Travel</th>
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left  font-bold">Entertainment</th>
+            <th className="bg-[#e2e9f3] border-b-[1.5px] border-[#1d222d] pl-4 pr-2 text-left  font-bold">Total</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody className="bg-white">
           {friends.map((friend) => (
             <tr key={friend}>
-              <th scope="row">{friend}</th>
+              <th scope="row" className="border-b border-[#c9c8c4] py-2.5 pl-4 pr-2 text-left font-semibold">{friend}</th>
               {categories.map((category) => (
-                <td key={category.name}>
-                  <button>{getShare(category, friend)}</button>
+                <td className="border-b border-[#c9c8c4] px-1 py-2.5 text-center"key={category.name}>
+                  <button className="w-full max-w-[76px] min-h-11 rounded-[10px] border-[1.5px] border-[#1d222d] bg-white font-semibold">{getShare(category, friend)}</button>
                 </td>
               ))}
-              <td>{getTotal(friend)}</td>
+              <td className="border-b border-[#c9c8c4] py-2.5 pl-1 pr-4 text-right text-lg font-bold">{getTotal(friend)}</td>
             </tr>
           ))}
         </tbody>
